@@ -32,6 +32,13 @@ He also publishes tech articles on his <a href="https://www.linkedin.com/in/igor
 <br>
 
 <div align="center">
+  <img src="/assets/streak.svg" alt="GitHub Streak">
+</div>
+
+<br>
+<br>
+
+<div align="center">
   If his open-source projects have saved you time or improved your workflow, consider supporting their continued development via <a href="https://liberapay.com/igorskyflyer/donate"><strong>LiberaPay</a> or <a href="https://ko-fi.com/igorskyflyer"><strong>Ko-Fi</strong></a>.
   <br>
   <br>
