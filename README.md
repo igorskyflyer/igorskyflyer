@@ -33,7 +33,7 @@ He also publishes tech articles on his <a href="https://www.linkedin.com/in/igor
 
 <div align="center">
   <figure>
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=igorskyflyer&langs_count=20&layout=compact&hide=mdx,json,markdown&card_width=480&theme=gotham&hide_border=true" alt="igorskyflyer's Top Languages card">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=igorskyflyer&langs_count=20&layout=compact&hide=mdx,json,markdown&card_width=495&theme=gotham&hide_border=true" alt="igorskyflyer's Top Languages card">
     <br>
     <em><strong>Figure 1.</strong> igorskyflyer's Top Languages</em>
   </figure>
