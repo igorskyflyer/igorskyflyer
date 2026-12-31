@@ -32,20 +32,19 @@ I also publish tech articles on my <a href="https://www.linkedin.com/in/igorskyf
 <br>
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://github-stats-extended-seven-phi.vercel.app/api?username=igorskyflyer&include_all_commits=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=gotham&hide_border=true&card_width=495&show_icons=true&rank_icon=percentile" alt="igorskyflyer's GitHub stats card">
-        <br>
-        <em><strong>Figure 1.</strong> igorskyflyer's Stats</em>
-      </td>
-      <td align="center">
-        <img src="https://github-stats-extended-seven-phi.vercel.app/api/top-langs/?username=igorskyflyer&langs_count=12&layout=compact&hide=mdx%2Cjson%2Cmarkdown&card_width=495&theme=gotham&hide_border=true&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR" alt="igorskyflyer's Top Languages card">
-        <br>
-        <em><strong>Figure 2.</strong> igorskyflyer's Top Languages</em>
-      </td>
-    </tr>
-  </table>
+  <figure>
+    <img src="https://github-stats-extended-seven-phi.vercel.app/api?username=igorskyflyer&include_all_commits=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=gotham&hide_border=true&card_width=495&show_icons=true&rank_icon=percentile" alt="igorskyflyer's GitHub stats card">
+    <br>
+    <em><strong>Figure 1.</strong> igorskyflyer's Stats</em>
+  </figure>
+  <br>
+  <br>
+  <figure>
+    <img src="https://github-stats-extended-seven-phi.vercel.app/api/top-langs/?username=igorskyflyer&langs_count=12&layout=compact&hide=mdx%2Cjson%2Cmarkdown&card_width=495&theme=gotham&hide_border=true&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR" alt="igorskyflyer's Top Languages card">
+    <br>
+    <em><strong>Figure 2.</strong> igorskyflyer's Top Languages</em>
+  </figure>
+  <br>
   <br>
   <figure>
     <img src="/assets/streak.svg" alt="igorskyflyer's GitHub Streak">
