@@ -25,14 +25,24 @@
 <br>- <a href="https://igorskyflyer.me/blog/how-to-write-low-performance-css-animations/" target="_blank"><strong><em>How to write low performance CSS animations 🐌</em></strong></a><!-- BLOG-POST-LIST:END -->
 <br>
 <br>
-He also publishes tech articles on his <a href="https://www.linkedin.com/in/igorskyflyer/recent-activity/articles/"><strong>LinkedIn</strong></a> profile. 
+He also publishes tech articles on his <a href="https://www.linkedin.com/in/igorskyflyer/recent-activity/articles/"><strong>LinkedIn</strong></a> profile.
 
 <br>
 <br>
 <br>
 
 <div align="center">
-  <img src="/assets/streak.svg" alt="GitHub Streak">
+  <figure>
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=igorskyflyer&langs_count=20&layout=compact&hide=mdx&card_width=320&theme=gotham&hide_border=true" alt="igorskyflyer's Top Languages card">
+    <br>
+    <em><strong>Figure 1.</strong> igorskyflyer's Top Languages</em>
+  </figure>
+  <br>
+   <figure>
+    <img src="/assets/streak.svg" alt="igorskyflyer's GitHub Streak">
+    <br>
+    <em><strong>Figure 2.</strong> igorskyflyer's GitHub Streak</em>
+  </figure>
 </div>
 
 <br>
