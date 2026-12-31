@@ -40,7 +40,7 @@ He also publishes tech articles on his <a href="https://www.linkedin.com/in/igor
   <br>
   <br>
   <figure>
-    <img src=https://github-stats-extended-git-release-igor-dimitrijevis-projects.vercel.app/api/top-langs/?username=igorskyflyer&langs_count=20&layout=compact&hide=mdx,json,markdown&card_width=495&theme=gotham&hide_border=true" alt="igorskyflyer's Top Languages card">
+    <img src="https://github-stats-extended-git-release-igor-dimitrijevis-projects.vercel.app/api/top-langs/?username=igorskyflyer&langs_count=20&layout=compact&hide=mdx,json,markdown&card_width=495&theme=gotham&hide_border=true&owner_affiliations=OWNER,ORGANIZATION_MEMBER" alt="igorskyflyer's Top Languages card">
     <br>
     <em><strong>Figure 2.</strong> igorskyflyer's Top Languages</em>
   </figure>
