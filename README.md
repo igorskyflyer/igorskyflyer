@@ -33,7 +33,7 @@ He also publishes tech articles on his <a href="https://www.linkedin.com/in/igor
 
 <div align="center">
   <figure>
-    <img src="https://gh-stats.com/api/igorskyflyer?theme=onyx&widgets=focus%2Cgrade" alt="igorskyflyer's GitHub stats card">
+    <img src="https://github-stats-extended-seven-phi.vercel.app/api?username=igorskyflyer&include_all_commits=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=gotham&hide_border=true&card_width=495" alt="igorskyflyer's GitHub stats card">
     <br>
     <em><strong>Figure 1.</strong> igorskyflyer's Stats</em>
   </figure>
