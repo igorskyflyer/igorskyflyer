@@ -33,16 +33,23 @@ He also publishes tech articles on his <a href="https://www.linkedin.com/in/igor
 
 <div align="center">
   <figure>
+    <img src="https://gh-stats.com/api/igorskyflyer?theme=onyx&widgets=focus%2Cgrade%2Cname%2Cimpact" alt="igorskyflyer's GitHub stats card">
+    <br>
+    <em><strong>Figure 1.</strong> igorskyflyer's Stats</em>
+  </figure>
+  <br>
+  <br>
+  <figure>
     <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=igorskyflyer&langs_count=20&layout=compact&hide=mdx,json,markdown&card_width=495&theme=gotham&hide_border=true" alt="igorskyflyer's Top Languages card">
     <br>
-    <em><strong>Figure 1.</strong> igorskyflyer's Top Languages</em>
+    <em><strong>Figure 2.</strong> igorskyflyer's Top Languages</em>
   </figure>
   <br>
   <br>
   <figure>
     <img src="/assets/streak.svg" alt="igorskyflyer's GitHub Streak">
     <br>
-    <em><strong>Figure 2.</strong> igorskyflyer's GitHub Streak</em>
+    <em><strong>Figure 3.</strong> igorskyflyer's GitHub Streak</em>
   </figure>
 </div>
 
