@@ -38,7 +38,8 @@ He also publishes tech articles on his <a href="https://www.linkedin.com/in/igor
     <em><strong>Figure 1.</strong> igorskyflyer's Top Languages</em>
   </figure>
   <br>
-   <figure>
+  <br>
+  <figure>
     <img src="/assets/streak.svg" alt="igorskyflyer's GitHub Streak">
     <br>
     <em><strong>Figure 2.</strong> igorskyflyer's GitHub Streak</em>
