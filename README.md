@@ -35,9 +35,9 @@ I also publish tech articles on my <a href="https://www.linkedin.com/in/igorskyf
   <figure>
     <a href="https://rankfile.wanderpx.com/dev/serbia/igorskyflyer/" target="_blank" rel="noopener noreferrer">
       <img src="https://rankfile.wanderpx.com/badge/serbia/igorskyflyer.svg" alt="igorskyflyer's Rank in Serbia badge">
+    </a>
     <br>
     <em><strong>Figure 1.</strong> igorskyflyer's Rank in Serbia</em>
-    </a>
   </figure>
   <br>
   <br>
